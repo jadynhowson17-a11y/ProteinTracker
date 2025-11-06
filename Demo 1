@@ -1,0 +1,19 @@
+>>> # Protein tracker (15 lines)
+... print("Protein Tracker")
+...
+... goal = int(input("Enter your daily protein goal (grams): "))
+... meal1 = float(input("Protein from meal 1: "))
+... meal2 = float(input("Protein from meal 2: "))
+... meal3 = float(input("Protein from meal 3: "))
+...
+... total = meal1 + meal2 + meal3  # arithmetic + data types (float)
+... remaining = goal - total
+...
+... print("\n--- DAILY SUMMARY ---")
+... print("Protein goal:", goal, "grams")
+... print("Total protein eaten:", total, "grams")
+...
+... if remaining > 0:
+...     print("You need", remaining, "more grams to reach your goal.")
+... else:
+...     print("Goal met or exceeded! Great job!")
